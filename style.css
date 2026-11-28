@@ -118,3 +118,8 @@ body.playing #bMute{right:110px;width:44px;height:44px;border-radius:8px}
   #howList li{font-size:13px}
   #howList canvas{width:36px;height:36px}
 }
+
+/* 2026-11-28 背の低い画面（X のアプリの中）で広告を出す時だけ横丁が html に tm-adlift を付ける。全面クリアの画面は絵が縮むので、広告の分だけ絵を小さくする */
+html.tm-adlift #vEnd{gap:8px;padding:8px 16px calc(env(safe-area-inset-bottom) + var(--inapp-bot,0px) + 6px)}
+html.tm-adlift #endCv{max-height:calc(100svh - 370px)}
+html.tm-adlift .ebtns{gap:8px}
