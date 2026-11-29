@@ -174,13 +174,12 @@ await t('失敗の語りは最初が「最初は、だいたいこうなりま�
   const n = await q.evaluate(() => document.getElementById('narr').textContent); await q.close()
   expect(n === '最初は、だいたいこうなります。', n)
 })
-await t('画像で保存・Xでポスト（失敗の画面）', async () => {
+await t('Xでポスト（失敗の画面）', async () => {
   await p.evaluate(() => { pinr.load(0, { button: false }); pinr.dbg.pause(true) })
   await tapPin(p, 'B'); await finishRun(p)
-  const dl = p.waitForEvent('download', { timeout: 5000 })
-  await tap(p, '#bSave'); const d = await dl
+  expect(!(await p.$('#bSave')) && !(await p.$('#bEndSave')), 'save buttons removed')
   const href = await p.evaluate(() => document.getElementById('bPost').href)
-  expect(/pin-rescue-1\.png/.test(d.suggestedFilename()) && /x\.com\/intent\/post/.test(href) && /tom3games\.github\.io%2Fpin-rescue/.test(href), d.suggestedFilename() + ' ' + href)
+  expect(/x\.com\/intent\/post/.test(href) && /tom3games\.github\.io%2Fpin-rescue/.test(href), href)
 })
 await t('まれな変化（ネクタイの魔物・ボタンの金貨）でも落ちない', async () => {
   await p.evaluate(() => { pinr.load(3, { button: true, variant: { tie: true } }); pinr.dbg.pause(true) })

@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=RocknRoll+One&family=Shippori+Mincho+B1:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <canvas id="stage"></canvas>
@@ -65,13 +65,13 @@
   <div id="sheet" hidden>
     <div id="stamp"></div>
     <p id="narr"></p>
-    <div class="sbtns"><button id="bNext" class="cta"></button><div class="row"><button id="bSave" class="sub"></button><a id="bPost" class="sub" target="_blank" rel="noopener"></a></div></div>
+    <div class="sbtns"><div class="xrow"><button id="bNext" class="cta"></button><a id="bPost" class="sub xbtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a></div></div>
   </div>
 </main>
 
 <main id="vEnd" hidden>
   <div class="endbox"><canvas id="endCv" width="1080" height="1080"></canvas></div>
-  <div class="ebtns"><div class="row"><button id="bEndSave" class="sub"></button><a id="bEndPost" class="sub" target="_blank" rel="noopener"></a></div><button id="bAgain" class="cta"></button></div>
+  <div class="ebtns"><div class="xrow"><button id="bAgain" class="cta"></button><a id="bEndPost" class="sub xbtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a></div></div>
 </main>
 
 <button id="bMute" aria-label="sound" hidden><svg viewBox="0 0 32 32"><path d="M5 12h6l7-6v20l-7-6H5z" fill="currentColor"/><path id="mWave" d="M22 11q4 5 0 10M25 8q7 8 0 16" fill="none" stroke="currentColor" stroke-width="2.4"/><path id="mX" d="M22 12l8 8M30 12l-8 8" stroke="currentColor" stroke-width="2.6"/></svg></button>
@@ -107,7 +107,7 @@ setTimeout(function(){if(window.__jsUp)return;var d=document.createElement('div'
 <script src="data.js?v=2" onload="__bootStep()"></script>
 <script src="engine.js?v=2" onload="__bootStep()"></script>
 <script src="levels.js?v=2" onload="__bootStep()"></script>
-<script src="game.js?v=2"></script>
+<script src="game.js?v=4"></script>
 <script src="support.js?v=7" data-ja="金貨1枚" data-en="a gold coin"></script>
 </body>
 </html>
