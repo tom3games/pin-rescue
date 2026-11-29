@@ -420,7 +420,7 @@
     T = TXT[lang]; document.documentElement.lang = lang
     $('tl1').textContent = T.title1; $('tl2').textContent = T.title2; $('tl2').style.fontSize = lang === 'en' ? 'min(12.5vw,58px)' : ''; $('tl3').textContent = T.titleSub
     $('bStart').textContent = best > 0 && best < LV.length ? T.cont : T.start
-    $('bStages').textContent = T.stages; $('bHow').textContent = T.how; $('bLang').textContent = T.lang
+    $('bStages').textContent = T.stages; $('bHow').setAttribute('aria-label', T.how); $('bLang').textContent = T.lang
     $('stH').textContent = T.stages; $('bStBack').textContent = T.back; $('tabBasic').textContent = T.tabBasic; $('tabHard').textContent = T.tabHard(LV.length); $('lvTag').textContent = T.hardTag
     $('howH').textContent = T.howH; $('howLead').textContent = T.howLead; $('bHowClose').textContent = T.back
     $('howFoot').textContent = T.howFoot; $('lPrivacy').textContent = T.privacy

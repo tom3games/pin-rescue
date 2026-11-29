@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=RocknRoll+One&family=Shippori+Mincho+B1:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <canvas id="stage"></canvas>
@@ -33,8 +33,8 @@
     <p class="l3" id="tl3"></p>
   </div>
   <div class="tbtns">
-    <button id="bStart" class="cta"></button>
-    <div class="row"><button id="bStages" class="sub"></button><button id="bHow" class="sub"></button><button id="bLang" class="sub"></button></div>
+    <div class="startRow"><button id="bStart" class="cta"></button><button id="bHow" aria-label="遊び方"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg></button></div>
+    <div class="row"><button id="bStages" class="sub"></button><button id="bLang" class="sub"></button></div>
   </div>
 </main>
 
@@ -107,7 +107,7 @@ setTimeout(function(){if(window.__jsUp)return;var d=document.createElement('div'
 <script src="data.js?v=2" onload="__bootStep()"></script>
 <script src="engine.js?v=2" onload="__bootStep()"></script>
 <script src="levels.js?v=2" onload="__bootStep()"></script>
-<script src="game.js?v=4"></script>
+<script src="game.js?v=5"></script>
 <script src="support.js?v=7" data-ja="金貨1枚" data-en="a gold coin"></script>
 </body>
 </html>

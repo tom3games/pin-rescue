@@ -5,7 +5,7 @@ html{background:var(--rock);touch-action:manipulation;-webkit-text-size-adjust:1
 body{height:100%;overflow:hidden;color:var(--ink);font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 button,a{font-family:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer}
 #stage{position:fixed;inset:0;width:100vw;height:100svh;display:block;touch-action:none}
-main{position:fixed;inset:0;height:100svh;overflow:hidden;pointer-events:none;display:flex;flex-direction:column}
+main{position:fixed;inset:0;overflow:hidden;pointer-events:none;display:flex;flex-direction:column}
 main button,main a,main #grid,main .how{pointer-events:auto}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:4}
 .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
@@ -128,3 +128,10 @@ body.playing #bMute{right:110px;width:44px;height:44px;border-radius:8px}
 html.tm-adlift #vEnd{gap:8px;padding:8px 16px calc(env(safe-area-inset-bottom) + var(--inapp-bot,0px) + 6px)}
 html.tm-adlift #endCv{max-height:calc(100svh - 370px)}
 html.tm-adlift .ebtns{gap:8px}
+.startRow{display:flex;gap:10px;align-items:center;width:100%}
+.startRow>#bStart{flex:1;min-width:0;width:auto}
+#bHow{flex:0 0 56px;width:56px;height:56px;min-height:0;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid currentColor;background:rgba(255,255,255,.14);color:#fff;cursor:pointer}
+#bHow svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-height:720px){#bHow{flex-basis:50px;width:50px;height:50px}}
+@media (max-height:720px) and (orientation:portrait){#vTitle .logo h1{font-size:min(14vw,62px);-webkit-text-stroke:5px var(--line)}#vTitle .logo .l3{display:none}#vTitle .tbtns{gap:8px}}
+@media (max-height:720px) and (orientation:portrait){#vTitle{padding-bottom:max(8px,calc(env(safe-area-inset-bottom) + var(--inapp-bot,0px) + 8px))}}
