@@ -19,8 +19,19 @@
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=RocknRoll+One&family=Shippori+Mincho+B1:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=9">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@500;700&family=Nanum+Myeongjo:wght@700&family=RocknRoll+One&family=Shippori+Mincho+B1:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
+<style>
+/* 言語は押すと3つから選ぶ（2026-12-02 本人「3つから選べる形に」）。ボタンには地球と今の言語と ▾ */
+#bLang:not([hidden]){display:inline-flex!important;align-items:center;justify-content:center;white-space:nowrap;width:auto!important;min-width:44px;padding-left:8px!important;padding-right:8px!important}
+#bLang::after{content:'';display:inline-block;margin-left:5px;border:4px solid transparent;border-top:5px solid currentColor;border-bottom:0;opacity:.8;vertical-align:middle}
+#langMenu{position:fixed;top:56px;right:8px;z-index:9999;display:flex;flex-direction:column;min-width:132px;background:rgba(16,16,18,.96);border:1px solid rgba(255,255,255,.25);border-radius:10px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+#langMenu[hidden]{display:none!important}
+#langMenu button{height:44px;margin:0;padding:0 16px;text-align:left;font-weight:700;font-size:15px;line-height:1;color:#f4f4f2;background:none;border:0;border-radius:0;box-shadow:none;font-family:'Zen Kaku Gothic New','Gothic A1','Hiragino Sans','Apple SD Gothic Neo',sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#langMenu button+button{border-top:1px solid rgba(255,255,255,.12)}
+#langMenu button[aria-checked="true"]{background:rgba(255,255,255,.14)}
+#langMenu button[aria-checked="true"]::before{content:'';display:inline-block;width:6px;height:6px;margin:0 10px 2px -6px;border-radius:50%;background:currentColor}
+</style>
 </head>
 <body>
 <canvas id="stage"></canvas>
@@ -34,7 +45,7 @@
   </div>
   <div class="tbtns">
     <div class="startRow"><button id="bStart" class="cta"></button><button id="bHow" aria-label="遊び方"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg></button></div>
-    <div class="row"><button id="bStages" class="sub"></button><button id="bLang" class="sub"></button></div>
+    <div class="row"><button id="bStages" class="sub"></button><button id="bLang" class="sub" aria-label="Language" aria-haspopup="true" aria-expanded="false"></button></div>
   </div>
 </main>
 
@@ -87,6 +98,7 @@
   <div class="boot-bar"><i id="bootBar"></i></div>
 </div>
 
+<div id="langMenu" role="menu" hidden><button type="button" role="menuitemradio" data-l="ja">日本語</button><button type="button" role="menuitemradio" data-l="en">English</button><button type="button" role="menuitemradio" data-l="ko">한국어</button></div>
 <script>
 (function(){var o={passive:false};
 ['gesturestart','gesturechange','gestureend'].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault()},o)});
@@ -95,7 +107,7 @@ var l=0;document.addEventListener('touchend',function(e){var n=Date.now();if(n-l
 document.addEventListener('dblclick',function(e){e.preventDefault()},o);
 window.addEventListener('wheel',function(e){if(e.ctrlKey)e.preventDefault()},o);
 window.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&['+','-','=','0',';'].indexOf(e.key)>=0)e.preventDefault()});
-try{if((localStorage.getItem('pinr_lang')||((navigator.language||'ja').indexOf('ja')==0?'ja':'en'))=='en')document.getElementById('bootMsg').textContent='Polishing the pins'}catch(e){}
+try{var q=(new URLSearchParams(location.search).get('lang')||'').slice(0,2),n=(navigator.language||'ja'),l=['ja','en','ko'].indexOf(q)>=0?q:(localStorage.getItem('pinr_lang')||(n.indexOf('ja')==0?'ja':n.indexOf('ko')==0?'ko':'en'));if(l=='en')document.getElementById('bootMsg').textContent='Polishing the pins';if(l=='ko')document.getElementById('bootMsg').textContent='핀을 닦고 있습니다'}catch(e){}
 window.__bootN=0;window.__bootStep=function(){var n=++window.__bootN,b=document.getElementById('bootBar');if(b)b.style.transform='scaleX('+Math.min(1,n/6)+')'};
 setTimeout(function(){window.__bootTimeout=!window.__bootDone;document.getElementById('boot').classList.add('gone')},12000);
 var errs=[];window.addEventListener('error',function(e){errs.push((e.message||(e.target&&(e.target.src||e.target.href))||'error')+(e.filename?' @'+e.filename+':'+e.lineno:''))},true);
@@ -104,10 +116,11 @@ setTimeout(function(){if(window.__jsUp)return;var d=document.createElement('div'
 </script>
 <script src="tm.js?v=2" data-game="pin-rescue"></script>
 <script src="sfx.js?v=2" onload="__bootStep()"></script>
-<script src="data.js?v=2" onload="__bootStep()"></script>
+<script src="data.js?v=10" onload="__bootStep()"></script>
+<script src="ko.js?v=10"></script>
 <script src="engine.js?v=2" onload="__bootStep()"></script>
 <script src="levels.js?v=2" onload="__bootStep()"></script>
-<script src="game.js?v=5"></script>
-<script src="support.js?v=7" data-ja="金貨1枚" data-en="a gold coin"></script>
+<script src="game.js?v=10"></script>
+<script src="support.js?v=10" data-ja="金貨1枚" data-en="a gold coin" data-ko="금화 한 닢"></script>
 </body>
 </html>

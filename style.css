@@ -11,7 +11,7 @@ main button,main a,main #grid,main .how{pointer-events:auto}
 .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 
 /* 大事なボタンは緑だけ。下の厚みはこれ1つ */
-.cta{display:block;min-width:220px;min-height:58px;padding:0 28px;border:0;border-radius:14px;background:var(--cta);color:#fff;font-family:"RocknRoll One",sans-serif;font-size:24px;letter-spacing:.04em;box-shadow:0 5px 0 var(--ctaD);text-shadow:0 2px 0 rgba(0,0,0,.25);animation:cta 1.6s ease-in-out infinite}
+.cta{display:block;min-width:220px;min-height:58px;padding:0 28px;border:0;border-radius:14px;background:var(--cta);color:#fff;font-family:"RocknRoll One","Black Han Sans",sans-serif;font-size:24px;letter-spacing:.04em;box-shadow:0 5px 0 var(--ctaD);text-shadow:0 2px 0 rgba(0,0,0,.25);animation:cta 1.6s ease-in-out infinite}
 .cta:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ctaD)}
 .cta.small{min-height:48px;font-size:19px;min-width:160px;animation:none}
 @keyframes cta{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
@@ -24,21 +24,21 @@ main button,main a,main #grid,main .how{pointer-events:auto}
 /* タイトル */
 #vTitle{justify-content:space-between;padding:max(34px,env(safe-area-inset-top)) 16px max(22px,calc(env(safe-area-inset-bottom) + var(--inapp-bot,0px)))}
 .logo{text-align:center;margin-top:1svh;transform:rotate(-2deg);position:relative;z-index:1}
-.logo .l1{display:inline-block;font-family:"RocknRoll One",sans-serif;font-size:20px;background:#fff;color:#111;padding:2px 10px 3px;transform:rotate(-1deg)}
-.logo h1{font-family:"RocknRoll One",sans-serif;font-weight:400;white-space:nowrap;font-size:min(18vw,84px);line-height:1.05;color:var(--gold);-webkit-text-stroke:7px var(--line);paint-order:stroke fill;letter-spacing:.02em;filter:drop-shadow(0 5px 0 #000)}
-.logo .l3{font-family:"Shippori Mincho B1",serif;font-weight:600;font-size:19px;margin-top:4px;color:#fff;text-shadow:0 2px 6px #000}
+.logo .l1{display:inline-block;font-family:"RocknRoll One","Black Han Sans",sans-serif;font-size:20px;background:#fff;color:#111;padding:2px 10px 3px;transform:rotate(-1deg)}
+.logo h1{font-family:"RocknRoll One","Black Han Sans",sans-serif;font-weight:400;white-space:nowrap;font-size:min(18vw,84px);line-height:1.05;color:var(--gold);-webkit-text-stroke:7px var(--line);paint-order:stroke fill;letter-spacing:.02em;filter:drop-shadow(0 5px 0 #000)}
+.logo .l3{font-family:"Shippori Mincho B1","Nanum Myeongjo",serif;font-weight:600;font-size:19px;margin-top:4px;color:#fff;text-shadow:0 2px 6px #000}
 .tbtns{display:flex;flex-direction:column;align-items:center;gap:14px}
 
 /* ステージ */
 #vStages{align-items:center;justify-content:center;gap:14px;padding:20px 16px;background:rgba(20,15,11,.82)}
-#vStages h2,.how h2{font-family:"RocknRoll One",sans-serif;font-weight:400;font-size:26px;color:var(--gold);-webkit-text-stroke:4px var(--line);paint-order:stroke fill}
+#vStages h2,.how h2{font-family:"RocknRoll One","Black Han Sans",sans-serif;font-weight:400;font-size:26px;color:var(--gold);-webkit-text-stroke:4px var(--line);paint-order:stroke fill}
 #grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:min(100%,420px)}
 #grid button{position:relative;aspect-ratio:3/5;border:2px solid #241c15;border-radius:4px;background:#3a2e25;overflow:hidden;padding:0}
 #grid button canvas{width:100%;height:100%;display:block}
-#grid button b{position:absolute;left:4px;top:2px;font-family:"RocknRoll One",sans-serif;font-weight:400;font-size:20px;color:#fff;-webkit-text-stroke:3px #000;paint-order:stroke fill}
+#grid button b{position:absolute;left:4px;top:2px;font-family:"RocknRoll One","Black Han Sans",sans-serif;font-weight:400;font-size:20px;color:#fff;-webkit-text-stroke:3px #000;paint-order:stroke fill}
 #grid button i{position:absolute;right:4px;bottom:4px;width:16px;height:16px;border-radius:50%;background:var(--gold);border:2px solid #7a5200}
 #stTabs{display:flex;gap:8px}
-#stTabs button{min-width:120px;height:44px;padding:0 14px;border:2px solid #241c15;border-radius:4px;background:#3a2e25;color:#d8c9b0;font-family:"RocknRoll One",sans-serif;font-size:16px}
+#stTabs button{min-width:120px;height:44px;padding:0 14px;border:2px solid #241c15;border-radius:4px;background:#3a2e25;color:#d8c9b0;font-family:"RocknRoll One","Black Han Sans",sans-serif;font-size:16px}
 #stTabs button.on{background:#8a7a66;color:#2a2018;box-shadow:inset 0 2px 0 #b7a58b,inset 0 -3px 0 #6c5e4e}
 #stTabs #tabHard.on{background:#9a4a32;color:#fff2e0;box-shadow:inset 0 2px 0 #c77a5a,inset 0 -3px 0 #6a2e1e}
 #grid.hard{grid-template-columns:repeat(6,1fr);gap:6px}
@@ -46,7 +46,7 @@ main button,main a,main #grid,main .how{pointer-events:auto}
 #grid.hard button i{width:11px;height:11px;right:3px;bottom:3px}
 .lvplate.hard{background:#9a4a32;box-shadow:inset 0 2px 0 #c77a5a,inset 0 -3px 0 #6a2e1e}
 .lvplate.hard b{color:#fff2e0;text-shadow:0 1px 0 #4a1e12}
-#lvTag{grid-column:2;grid-row:1;justify-self:start;font-family:"RocknRoll One",sans-serif;font-size:14px;color:#ffb08a;-webkit-text-stroke:3px #1e1813;paint-order:stroke fill}
+#lvTag{grid-column:2;grid-row:1;justify-self:start;font-family:"RocknRoll One","Black Han Sans",sans-serif;font-size:14px;color:#ffb08a;-webkit-text-stroke:3px #1e1813;paint-order:stroke fill}
 #grid button.lock{filter:grayscale(1) brightness(.45)}
 #grid button.lock b::after{content:"";}
 
@@ -66,9 +66,9 @@ main button,main a,main #grid,main .how{pointer-events:auto}
 /* 遊ぶ画面 */
 .hud{display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:auto auto;align-items:center;column-gap:8px;row-gap:2px;padding:max(8px,env(safe-area-inset-top)) 8px 0}
 .lvplate{grid-column:1;grid-row:1;width:44px;height:44px;display:grid;place-items:center;background:#8a7a66;border:2px solid #241c15;border-radius:3px;box-shadow:inset 0 2px 0 #b7a58b,inset 0 -3px 0 #6c5e4e}
-.lvplate b{font-family:"RocknRoll One",sans-serif;font-weight:400;font-size:22px;color:#2a2018;text-shadow:0 1px 0 #b7a58b}
+.lvplate b{font-family:"RocknRoll One","Black Han Sans",sans-serif;font-weight:400;font-size:22px;color:#2a2018;text-shadow:0 1px 0 #b7a58b}
 .cap{grid-column:1/4;grid-row:2;min-width:0;text-align:center;position:relative;padding:0 4px}
-.cap span{display:inline-block;font-family:"RocknRoll One",sans-serif;font-size:clamp(19px,6.4vw,28px);line-height:1.15;color:#fff;-webkit-text-stroke:6px #000;paint-order:stroke fill;transform:rotate(-2deg)}
+.cap span{display:inline-block;font-family:"RocknRoll One","Black Han Sans",sans-serif;font-size:clamp(19px,6.4vw,28px);line-height:1.15;color:#fff;-webkit-text-stroke:6px #000;paint-order:stroke fill;transform:rotate(-2deg)}
 .cap span em{font-style:normal;color:#ffe14a}
 .cap i{position:absolute;left:6px;top:2px;font-style:normal;font-size:10px;line-height:1;padding:2px 4px;background:#f2f2f2;color:#555;border-radius:2px}
 .hbtns{grid-column:3;grid-row:1;display:flex;gap:6px}
@@ -77,14 +77,14 @@ main button,main a,main #grid,main .how{pointer-events:auto}
 
 #tutor{position:fixed;z-index:5;pointer-events:none;width:120px;display:flex;flex-direction:column;align-items:center;gap:2px}
 #tutor svg{width:54px;height:54px;animation:poke 1s ease-in-out infinite;filter:drop-shadow(0 3px 2px rgba(0,0,0,.5))}
-#tutor span{font-family:"RocknRoll One",sans-serif;font-size:18px;color:#fff;-webkit-text-stroke:5px #000;paint-order:stroke fill;white-space:nowrap}
+#tutor span{font-family:"RocknRoll One","Black Han Sans",sans-serif;font-size:18px;color:#fff;-webkit-text-stroke:5px #000;paint-order:stroke fill;white-space:nowrap}
 @keyframes poke{0%,100%{transform:translate(0,0)}50%{transform:translate(-6px,-8px)}}
 
 /* 決着（ドキュメンタリーの字幕） */
 #sheet{position:fixed;left:0;right:0;bottom:0;padding:0 16px max(18px,calc(env(safe-area-inset-bottom) + var(--inapp-bot,0px)));display:flex;flex-direction:column;align-items:center;gap:10px;pointer-events:none}
 #sheet .sbtns{display:flex;flex-direction:column;align-items:center;gap:10px;pointer-events:auto}
-#narr{font-family:"Shippori Mincho B1",serif;font-weight:600;font-size:18px;line-height:1.5;color:#fff;background:rgba(0,0,0,.78);padding:8px 14px;text-align:center;max-width:100%}
-#stamp{position:fixed;left:50%;top:30%;transform:translate(-50%,-50%) rotate(-8deg);font-family:"RocknRoll One",sans-serif;font-size:min(13vw,56px);line-height:1.1;text-align:center;white-space:nowrap;color:#ffe14a;-webkit-text-stroke:8px #000;paint-order:stroke fill;filter:drop-shadow(0 6px 0 #000)}
+#narr{font-family:"Shippori Mincho B1","Nanum Myeongjo",serif;font-weight:600;font-size:18px;line-height:1.5;color:#fff;background:rgba(0,0,0,.78);padding:8px 14px;text-align:center;max-width:100%}
+#stamp{position:fixed;left:50%;top:30%;transform:translate(-50%,-50%) rotate(-8deg);font-family:"RocknRoll One","Black Han Sans",sans-serif;font-size:min(13vw,56px);line-height:1.1;text-align:center;white-space:nowrap;color:#ffe14a;-webkit-text-stroke:8px #000;paint-order:stroke fill;filter:drop-shadow(0 6px 0 #000)}
 #stamp:empty{display:none}
 #stamp.on{animation:stamp .5s cubic-bezier(.2,.9,.3,1.3) both}
 @keyframes stamp{0%{transform:translate(-50%,-50%) rotate(-8deg) scale(2.4);opacity:0}100%{transform:translate(-50%,-50%) rotate(-8deg) scale(1);opacity:1}}
@@ -135,3 +135,6 @@ html.tm-adlift .ebtns{gap:8px}
 @media (max-height:720px){#bHow{flex-basis:50px;width:50px;height:50px}}
 @media (max-height:720px) and (orientation:portrait){#vTitle .logo h1{font-size:min(14vw,62px);-webkit-text-stroke:5px var(--line)}#vTitle .logo .l3{display:none}#vTitle .tbtns{gap:8px}}
 @media (max-height:720px) and (orientation:portrait){#vTitle{padding-bottom:max(8px,calc(env(safe-area-inset-bottom) + var(--inapp-bot,0px) + 8px))}}
+/* 韓国語: 日本語のフォントにハングルが無いので、韓国語のフォントを先に（2026-12-02） */
+:lang(ko) body{font-family:"Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+:lang(ko) .logo h1{white-space:normal}
